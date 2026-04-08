@@ -1,0 +1,6 @@
+psycopg2-binary
+yfinance
+streamlit
+requests
+python-dotenv
+pytest
